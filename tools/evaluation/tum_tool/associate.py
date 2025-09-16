@@ -1,4 +1,11 @@
 #!/usr/bin/python
+
+# Blind Review Note: 
+# The implementation is provided by 
+# "A Benchmark for the Evaluation of RGB-D SLAM Systems" (IROS 2012)
+# and is used under its original license. The copyright is held by 
+# the respective authors. We have included it for review convenience.
+
 # Software License Agreement (BSD License)
 #
 # Copyright (c) 2013, Juergen Sturm, TUM

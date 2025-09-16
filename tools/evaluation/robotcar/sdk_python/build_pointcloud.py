@@ -1,3 +1,9 @@
+# Blind Review Note: 
+# The implementation is provided by 
+# "1 Year, 1000km: The Oxford RobotCar Dataset" (IJRR 2016)
+# and is used under its original license. The copyright is held by 
+# the respective authors. We have included it for review convenience.
+
 ################################################################################
 #
 # Copyright (c) 2017 University of Oxford
