@@ -1,3 +1,8 @@
+# Blind Review Note: 
+# The implementation is provided by 
+# "Self-Supervised 3D Keypoint Learning for Ego-Motion Estimation" (CoRL 2020)
+# and is used under its original license. The copyright is held by 
+# the respective authors. We have included it for review convenience.
 # Copyright 2020 Toyota Research Institute.  All rights reserved.
 
 from functools import lru_cache

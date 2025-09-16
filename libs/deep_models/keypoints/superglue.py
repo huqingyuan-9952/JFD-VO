@@ -1,3 +1,9 @@
+# Blind Review Note: 
+# The implementation is provided by 
+# "SuperGlue: Learning Feature Matching with Graph Neural Networks" (CVPR 2020)
+# and is used under its original license. The copyright is held by 
+# the respective authors. We have included it for review convenience.
+
 # %BANNER_BEGIN%
 # ---------------------------------------------------------------------
 # %COPYRIGHT_BEGIN%

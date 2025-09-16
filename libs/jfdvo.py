@@ -1,3 +1,17 @@
+# Blind Review Note: 
+# The implementation is provided by 
+# "Visual Odometry Revisited: What Should Be Learnt?" (ICRA 2020)
+# Modifications have been made to integrate with our framework.
+# The original copyright and license are maintained below.
+''''''
+'''
+@Author: Huangying Zhan (huangying.zhan.work@gmail.com)
+@Date: 2019-01-01
+@Copyright: Copyright (C) Huangying Zhan 2020. All rights reserved. Please refer to the license file.
+@LastEditTime: 2020-07-09
+@LastEditors: Huangying Zhan
+@Description: DF-VO core program
+'''
 
 import cv2
 import copy

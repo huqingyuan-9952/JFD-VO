@@ -1,3 +1,9 @@
+# Blind Review Note: 
+# The implementation is provided by 
+# "Digging into Self-Supervised Monocular Depth Prediction" (ICCV 2019)
+# and is used under its original license. The copyright is held by 
+# the respective authors. We have included it for review convenience.
+
 # Copyright Niantic 2019. Patent Pending. All rights reserved.
 #
 # This software is licensed under the terms of the Monodepth2 licence

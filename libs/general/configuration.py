@@ -1,4 +1,17 @@
-
+# Blind Review Note: 
+# The implementation is provided by 
+# "Visual Odometry Revisited: What Should Be Learnt?" (ICRA 2020)
+# and is used under its original license. The copyright is held by 
+# the respective authors. We have included it for review convenience.
+''''''
+'''
+@Author: Huangying Zhan (huangying.zhan.work@gmail.com)
+@Date: 2020-05-19
+@Copyright: Copyright (C) Huangying Zhan 2020. All rights reserved. Please refer to the license file.
+@LastEditTime: 2020-05-20
+@LastEditors: Huangying Zhan
+@Description: ConfigLoader contains operations for processing multiple yml files
+'''
 
 from easydict import EasyDict as edict
 import yaml

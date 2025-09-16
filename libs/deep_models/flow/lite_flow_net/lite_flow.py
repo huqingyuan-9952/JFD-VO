@@ -1,4 +1,18 @@
+# Blind Review Note: 
+# The implementation is provided by 
+# "Visual Odometry Revisited: What Should Be Learnt?" (ICRA 2020)
+# and is used under its original license. The copyright is held by 
+# the respective authors. We have included it for review convenience.
 
+''''''
+'''
+@Author: Huangying Zhan (huangying.zhan.work@gmail.com)
+@Date: 2020-05-19
+@Copyright: Copyright (C) Huangying Zhan 2020. All rights reserved. Please refer to the license file.
+@LastEditTime: 2020-06-04
+@LastEditors: Huangying Zhan
+@Description: This is the interface for LiteFlowNet
+'''
 
 import cv2
 import math

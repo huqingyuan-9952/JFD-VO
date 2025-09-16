@@ -1,4 +1,14 @@
 /*
+
+# Blind Review Note: 
+# The implementation is provided by 
+# "StereoScan: Dense 3d Reconstruction in Real-time" (IV 2011)
+# and is used under its original license. The copyright is held by 
+# the respective authors. We have included it for review convenience.
+
+*/
+
+/*
 Copyright 2011. All rights reserved.
 Institute of Measurement and Control Systems
 Karlsruhe Institute of Technology, Germany

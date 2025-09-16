@@ -1,4 +1,9 @@
 #!/usr/bin/env python
+# Blind Review Note: 
+# The implementation is provided by 
+# "Visual Odometry Revisited: What Should Be Learnt?" (ICRA 2020)
+# and is used under its original license. The copyright is held by 
+# the respective authors. We have included it for review convenience.
 
 from __future__ import print_function
 
