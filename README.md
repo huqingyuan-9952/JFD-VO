@@ -101,3 +101,22 @@ To prepare your own dataset, the following steps are required:
 2. Modify the camera intrinsic matrix accordingly to match the resized images. For convenience, you can directly replace the `calib.txt` files in the KITTI dataset with your updated calibration parameters.
 3. Update the configuration `.yml` file to reflect the paths and parameters of the new dataset.
 4. After completing the above steps, you can run the system with your own data.
+
+
+
+
+### License
+The code is released under the permissive MIT license.
+
+
+### Related Projects
+
+This repository incorporates and adapts components from several outstanding open-source projects:
+
+- [DF-VO](https://github.com/Huangying-Zhan/DF-VO)  
+- [monodepth2](https://github.com/nianticlabs/monodepth2)  
+- [LiteFlowNet](https://github.com/twhui/LiteFlowNet)  
+- [SuperPoint](https://github.com/rpautrat/SuperPoint)  
+- [pytorch-liteflownet](https://github.com/sniklaus/pytorch-liteflownet)
+
+The borrowed code is used in accordance with the original licenses of the respective projects.
