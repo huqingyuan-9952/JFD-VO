@@ -173,8 +173,8 @@ docker run --rm --gpus all --user $(id -u):$(id -g) -e HOME=/tmp -v $PWD/data:/d
 
 2026-12-28, same type of computer (RTX 3090, 2 CPU cores, 24 GB memory limit).
 
-- **Build** from a fresh clone without the Docker cache: 10 minutes, 7.06 GB.
-- **`docker/fetch_data.py`**: networks and ground truth of sequence 10 downloaded again, equal to those of the scored runs. The image part, which had not been run before, was
+- **Build** without the Docker cache, from a clean copy whose Dockerfile and scripts equal this branch: 10 minutes, 7.06 GB.
+- **`docker/fetch_data.py`**: networks and ground truth of sequence 10 downloaded again, equal to those of the scored runs. The image part, which had not been run in this replication, was
   tested with the first three images of sequence 10: images and `calib.txt` are equal to the files used before. All images were not downloaded again.
 - **`docker/check_models.py`**: all keys match, and the flow file is the one of DF-VO.
 - **Demo, sequence 10, seed 4869**: 2.537 %, 1.053 degrees per 100 m, ATE 4.397 m, RPE 0.022 m and 0.052 degrees. The trajectory file is identical to the scored one. It ends
